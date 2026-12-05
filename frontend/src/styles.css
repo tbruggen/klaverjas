@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #0b6623;
+  color: #fff;
+}
+
+.home,
+.lobby {
+  max-width: 320px;
+  margin: 10vh auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+button {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+}
+
+button {
+  background: #ffd54a;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:disabled {
+  background: #9e9e9e;
+  cursor: not-allowed;
+}
+
+.join-row {
+  display: flex;
+  gap: 8px;
+}
+
+.code {
+  font-size: 24px;
+  letter-spacing: 4px;
+}
+
+.error {
+  color: #ff8a80;
+}
+
+.game {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+.scoreboard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  padding: 8px;
+}
+
+.banner {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 8px;
+  padding: 12px;
+  margin: 8px 0;
+}
+
+.trump-picker {
+  text-align: center;
+  margin: 8px 0;
+}
+
+.trump-picker button {
+  font-size: 28px;
+  margin: 0 6px;
+  width: 56px;
+}
+
+.table {
+  position: relative;
+  height: 160px;
+  margin: 12px 0;
+}
+
+.played {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.played.bottom { bottom: 0; left: 50%; transform: translateX(-50%); }
+.played.top { top: 0; left: 50%; transform: translateX(-50%); }
+.played.left { left: 0; top: 50%; transform: translateY(-50%); }
+.played.right { right: 0; top: 50%; transform: translateY(-50%); }
+
+.player-name {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.card {
+  display: inline-block;
+  background: #fff;
+  color: #000;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 20px;
+  font-weight: 700;
+  min-width: 44px;
+  text-align: center;
+}
+
+.card.red {
+  color: #c62828;
+}
+
+.hand {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.hand .card {
+  padding: 14px 10px;
+}
+
+.hand-label {
+  text-align: center;
+  opacity: 0.7;
+  font-size: 13px;
+}
+
+.status {
+  text-align: center;
+  min-height: 24px;
+  margin: 6px 0;
+}
